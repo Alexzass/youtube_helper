@@ -1,0 +1,11 @@
+services:
+  api:
+    image: rust:1.91
+    working_dir: /app
+    env_file:
+      - .env
+    volumes:
+      - ./api:/app
+    ports:
+      - "8080:8000"
+    command: tail -f /dev/null

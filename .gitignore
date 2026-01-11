@@ -1,0 +1,9 @@
+/ready_vids
+/saves
+/templates
+
+/api/.env
+
+/api/target
+
+.env
